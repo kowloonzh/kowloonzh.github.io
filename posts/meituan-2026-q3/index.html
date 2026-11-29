@@ -1,0 +1,1656 @@
+<!DOCTYPE html><html dir="ltr" lang="zh-CN" class="overflow-y-scroll scroll-smooth"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.ico"><link rel="canonical" href="https://kowloonzh.github.io/posts/meituan-2026-q3/"><meta name="generator" content="Astro v7.4.2"><!-- Font --><style>@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/2213c1e7fbe06cc7.woff") format("woff"), url("/_astro/fonts/b87f789471b4c602.ttf") format("truetype");font-display:swap;font-weight:300;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/c487dbd9c215141e.woff") format("woff"), url("/_astro/fonts/bb0c016d60298234.ttf") format("truetype");font-display:swap;font-weight:400;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/0976c79a1e97c08d.woff") format("woff"), url("/_astro/fonts/b3e69a4f03324880.ttf") format("truetype");font-display:swap;font-weight:500;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/3c46d5a1dde2929d.woff") format("woff"), url("/_astro/fonts/0ff1dfaf1dff21d0.ttf") format("truetype");font-display:swap;font-weight:600;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/e9aa617e80052f4b.woff") format("woff"), url("/_astro/fonts/d9a5ad8b8018e5de.ttf") format("truetype");font-display:swap;font-weight:700;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/5056f1a50e5e7744.woff") format("woff"), url("/_astro/fonts/3e4dac0d0220e48a.ttf") format("truetype");font-display:swap;font-weight:300;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/e734307f8c328338.woff") format("woff"), url("/_astro/fonts/ba3036786bf88603.ttf") format("truetype");font-display:swap;font-weight:400;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/dfa89044152f7da4.woff") format("woff"), url("/_astro/fonts/39aec4e7fc7cc077.ttf") format("truetype");font-display:swap;font-weight:500;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/8bbd58b325585200.woff") format("woff"), url("/_astro/fonts/b33609507afd910d.ttf") format("truetype");font-display:swap;font-weight:600;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/_astro/fonts/035035a9ddbd14aa.woff") format("woff"), url("/_astro/fonts/50fcf54bf575f53f.ttf") format("truetype");font-display:swap;font-weight:700;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:300;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:400;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:500;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:600;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:700;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:300;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:400;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:500;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:600;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:700;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}:root{--font-google-sans-code:"Google Sans Code-1a30c214885cb404","Google Sans Code-1a30c214885cb404 fallback: Courier New",monospace;}</style><!-- Primary meta --><title>美团财报深度分析报告 | 井久</title><meta name="title" content="美团财报深度分析报告 | 井久"><meta name="description" content="说明：本报告为基于公开财报和行情快照的分析，不构成投资建议。"><meta name="author" content="井久"><link rel="sitemap" href="/sitemap-index.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:site_name" content="井久"><meta property="og:title" content="美团财报深度分析报告 | 井久"><meta property="og:description" content="说明：本报告为基于公开财报和行情快照的分析，不构成投资建议。"><meta property="og:url" content="https://kowloonzh.github.io/posts/meituan-2026-q3/"><!-- Twitter / X --><meta property="twitter:card" content="summary"><meta property="twitter:url" content="https://kowloonzh.github.io/posts/meituan-2026-q3/"><meta property="twitter:title" content="美团财报深度分析报告 | 井久"><meta property="twitter:description" content="说明：本报告为基于公开财报和行情快照的分析，不构成投资建议。"><!-- RSS autodiscovery --><link rel="alternate" type="application/rss+xml" title="井久" href="https://kowloonzh.github.io/rss.xml/"><!-- Filled at runtime by theme.ts to match the current background colour --><meta name="theme-color" content=""><!-- Extra head content injected by child layouts (e.g. JSON-LD, article meta) --><meta property="og:type" content="article"><meta property="article:published_time" content="2026-11-29T08:28:47.000Z"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"美团财报深度分析报告 | 井久","datePublished":"2026-11-29T08:28:47.000Z","author":[{"@type":"Person","name":"井久","url":"https://github.com/kowloonzh"}]}</script><!--
+      Inline FOUC-prevention script: sets data-theme on <html> before
+      the browser paints. Runs synchronously, no defer/async.
+    --><script>
+      (function () {
+        const stored = localStorage.getItem("theme");
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)"
+        ).matches;
+        const theme = stored ?? (prefersDark ? "dark" : "light");
+        const root = document.firstElementChild;
+        root?.setAttribute("data-theme", theme);
+        root?.classList.toggle("dark", theme === "dark");
+        // Expose value so theme.ts can skip re-detection.
+        window.__theme = { value: theme };
+      })();
+    </script><script>
+          // 百度统计。ClientRouter 切页不刷新，切页后手动上报一次 PV。
+          if (!window._hmt) {
+            window._hmt = [];
+            const hm = document.createElement("script");
+            hm.src =
+              "https://hm.baidu.com/hm.js?52e54a294e73ad3da039f9aedf7d116d";
+            document.head.appendChild(hm);
+            document.addEventListener("astro:after-swap", () => {
+              window._hmt.push(["_trackPageview", location.pathname]);
+            });
+          }
+        </script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.BDCjmQ8c.js"></script><link rel="stylesheet" href="/_astro/Footer.CiUNKT_E.css"><style>@keyframes astroFadeInOut{0%{opacity:1}to{opacity:0}}@keyframes astroFadeIn{0%{opacity:0;mix-blend-mode:plus-lighter}to{opacity:1;mix-blend-mode:plus-lighter}}@keyframes astroFadeOut{0%{opacity:1;mix-blend-mode:plus-lighter}to{opacity:0;mix-blend-mode:plus-lighter}}@keyframes astroSlideFromRight{0%{transform:translate(100%)}}@keyframes astroSlideFromLeft{0%{transform:translate(-100%)}}@keyframes astroSlideToRight{to{transform:translate(100%)}}@keyframes astroSlideToLeft{to{transform:translate(-100%)}}@media (prefers-reduced-motion){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*),[data-astro-transition-scope]{animation:none!important}}
+</style><style>[data-astro-transition-scope="astro-bztu2lml-1"] { view-transition-name: others; }@layer astro { ::view-transition-old(others) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(others) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(others) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(others) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-bztu2lml-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-bztu2lml-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-bztu2lml-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-bztu2lml-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-bztu2lml-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-bztu2lml-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-bztu2lml-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-bztu2lml-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style></head><body class="bg-background font-app text-foreground selection:bg-accent/75 selection:text-accent-foreground flex min-h-svh flex-col"><a id="skip-to-content" href="#main-content" class="bg-background text-accent absolute inset-s-16 -top-full z-50 px-3 py-2 backdrop-blur-lg transition-all focus:top-4">跳到正文</a><header class="app-layout flex flex-col items-center justify-between sm:flex-row"><div class="border-border bg-background relative flex w-full items-baseline justify-between border-b py-4 sm:items-center sm:py-6"><a href="/" class="absolute py-1 text-xl leading-8 font-semibold whitespace-nowrap sm:static sm:my-auto sm:text-2xl sm:leading-none">井久</a><nav id="nav-menu" class="flex w-full flex-col items-center sm:ms-2 sm:flex-row sm:justify-end sm:space-x-4 sm:py-0"><button id="menu-btn" class="focus-outline self-end p-2 sm:hidden" aria-label="打开菜单" aria-expanded="false" aria-controls="menu-items" data-label-open="打开菜单" data-label-close="关闭菜单"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="hidden" viewBox="0 0 24 24" id="close-icon"><path stroke="none" d="M0 0h24v24H0z" /><path d="M18 6 6 18M6 6l12 12" /></svg><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="icon icon-tabler icons-tabler-outline icon-tabler-menu-deep" viewBox="0 0 24 24" id="menu-icon"><path stroke="none" d="M0 0h24v24H0z" /><path d="M4 6h16M7 12h13M10 18h10" /></svg></button><ul id="menu-items" class="[&amp;&gt;li&gt;a]:hover:text-accent mt-4 hidden w-44 grid-cols-2 place-content-center gap-2 sm:mt-0 sm:flex sm:w-auto sm:gap-x-5 sm:gap-y-0 sm:[&amp;&gt;li]:h-8 [&amp;&gt;li&gt;a]:block [&amp;&gt;li&gt;a]:px-4 [&amp;&gt;li&gt;a]:py-3 [&amp;&gt;li&gt;a]:text-center [&amp;&gt;li&gt;a]:font-medium sm:[&amp;&gt;li&gt;a]:px-2 sm:[&amp;&gt;li&gt;a]:py-1"><li class="col-span-2"><a href="/posts/" class="active-nav">文章</a></li><li class="col-span-2"><a href="/tags/">标签</a></li><li class="col-span-2"><a href="/about/">关于</a></li><li class="col-span-2"><a href="/archives/" title="归档" aria-label="归档" class="group inline-flex items-center gap-1 hover:text-accent focus-outline flex size-full justify-center p-3 sm:relative sm:size-8 sm:p-0"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="hidden sm:absolute sm:top-1/2 sm:left-1/2 sm:block sm:size-6 sm:-translate-x-1/2 sm:-translate-y-1/2" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2 2 2 0 0 1-2 2H5a2 2 0 0 1-2-2M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M10 12h4" /></svg><span class="sm:sr-only">归档</span></a></li><li class="col-span-1 flex items-center justify-center"><a href="/search/" title="搜索" aria-label="搜索" class="group inline-flex items-center gap-1 hover:text-accent focus-outline relative size-8"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="absolute top-1/2 left-1/2 size-6 -translate-x-1/2 -translate-y-1/2" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M21 21l-6-6" /></svg><span class="sr-only">搜索</span></a></li><li class="col-span-1 flex items-center justify-center"><button id="theme-btn" class="focus-outline hover:[&amp;&gt;svg]:stroke-accent relative size-12 p-4 sm:size-8" title="切换明暗主题" aria-label="auto" aria-live="polite"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="absolute top-[50%] left-[50%] translate-[-50%] scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z" /></svg><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="absolute top-[50%] left-[50%] translate-[-50%] scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M14.828 14.828a4 4 0 1 0-5.656-5.656 4 4 0 0 0 5.656 5.656M6.343 17.657l-1.414 1.414M6.343 6.343 4.929 4.929M17.657 6.343l1.414-1.414M17.657 17.657l1.414 1.414M4 12H2M12 4V2M20 12h2M12 20v2" /></svg></button></li></ul></nav></div></header><script type="module">function e(){let e=document.querySelector(`#menu-btn`),t=document.querySelector(`#menu-items`),n=document.querySelector(`#menu-icon`),r=document.querySelector(`#close-icon`);if(!e||!t||!n||!r)return;let i=e.dataset.labelOpen??`Open menu`,a=e.dataset.labelClose??`Close menu`;e.addEventListener(`click`,()=>{let o=e.getAttribute(`aria-expanded`)===`true`;e.setAttribute(`aria-expanded`,o?`false`:`true`),e.setAttribute(`aria-label`,o?i:a),t.classList.toggle(`hidden`),t.classList.toggle(`grid`),n.classList.toggle(`hidden`),r.classList.toggle(`hidden`)})}function t(){let e=document.getElementById(`skip-to-content`);e&&e.addEventListener(`click`,e=>{if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;e.preventDefault();let t=document.getElementById(`main-content`);t&&(t.setAttribute(`tabindex`,`-1`),t.addEventListener(`blur`,()=>t.removeAttribute(`tabindex`),{once:!0}),t.focus(),t.scrollIntoView({behavior:`smooth`}))})}e(),document.addEventListener(`astro:after-swap`,e),t(),document.addEventListener(`astro:after-swap`,t);</script><div class="app-layout flex items-center justify-start"><a id="back-button" href="/" class="group inline-flex items-center gap-1 hover:text-accent focus-outline hover:text-foreground/75 -ms-2 mt-8 mb-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 rtl:rotate-180" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m15 6-6 6 6 6" /></svg><span>返回</span></a></div><script type="module">function e(){let e=document.querySelector(`#back-button`),t=sessionStorage.getItem(`backUrl`);t&&e&&(e.href=t)}document.addEventListener(`astro:page-load`,e),e();</script><main id="main-content" class="app-layout" data-pagefind-body><h1 style="view-transition-name:meituan-2026-q3" class="text-accent inline-block text-2xl font-bold sm:text-3xl">美团财报深度分析报告</h1><div class="my-2 flex items-center gap-2"><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005" /></svg><time class="text-sm sm:text-base" datetime="2026-11-29T08:28:47.000Z">2026-11-29</time></div><span aria-hidden="true" class="text-muted-foreground max-sm:hidden hidden">|</span></div><article id="article" class="mt-8 w-full app-prose max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"><p>说明：本报告为基于公开财报和行情快照的分析，不构成投资建议。</p>
+<h2 id="1-投资结论">1. 投资结论</h2>
+<p>综合结论：继续观察；对已有持仓，当前价格处于本报告假设的持有区，尚未进入具有充分安全边际的轻仓或强击球区间。</p>
+<p>公司质量：良好。核心本地商业具备高壁垒即时配送网络、商户生态与充裕净现金底座，但 2025—2026 年上半年外卖补贴战证明其盈利能力对竞争格局高度敏感，且海外扩张与 AI 投入仍在持续耗资。</p>
+<p>当前估值：合理。因 2025 年下半年至 2026 年一季度巨额补贴亏损，TTM 归母净利润仍为负值（约 -177.46 亿元），表观 PE 失效；按本报告假设的 220 亿元常态化归母净利润折算，当前市值对应常态 PE 约 16.18 倍，结合约 776 亿元净现金缓冲大致合理，但不能直接认定明显低估。</p>
+<p>当前价格：67.85 港元，美团-W（03690.HK）港股，2026 年 11 月 27 日 16:09:03 收盘行情快照（非当日快照，距分析日 2 个自然日）。</p>
+<p>内在价值区间：约 50.32—75.48 港元，为常态盈利情景估值区间，并非股价预测。</p>
+<p>合理价值：约 62.90 港元。</p>
+<p>理想买入价：约 44.03 港元，按合理价值的 70% 计算。</p>
+<p>强击球区：价格不高于 44.03 港元。</p>
+<p>保守观察区：44.03 港元以上、50.32 港元及以下。</p>
+<p>轻仓区：50.32 港元以上、62.90 港元及以下。</p>
+<p>持有区：62.90 港元以上、75.48 港元及以下。</p>
+<p>高估/减仓区：高于 75.48 港元；仍需结合届时竞争格局、利润率修复进度与资本开支重新判断。</p>
+<p>一句话理由：2026 年第三季度外卖补贴趋于理性、核心本地商业经营利润转正至 57 亿元，但当季 20.7 亿元净利中含 23.5 亿元金融投资公允价值收益，盈利修复尚处早期，估值应等待核心利润率持续站稳。</p>
+<p>关键假设：采用常态化年度归母净利润 220 亿元人民币（较 2024 年峰值 358.07 亿元下调约 39%，反映常态竞争烈度、海外 Keeta 与 AI 持续投入）、总股本 61.7551 亿股、汇率 1 港元 = 0.8496 人民币，以及 12／15／18 倍情景 PE；220 亿元为分析假设，并非公司盈利指引。</p>
+<p>重大审计/排雷提示：未发现非标准审计意见这一否决项（2021—2025 年连续五年为罗兵咸永道标准无保留意见）；但需高度关注三项现实提示：一是 2025 年受补贴战拖累录得经营现金流净流出 138.15 亿元，不满足“连续三年经营现金流为正”的排雷标准，2026 年前三季度已重新转正至 75.03 亿元；二是截至 2026 年 6 月末商誉净值 277.74 亿元（占归母权益约 16.41%）仍列为关键审计事项；三是 2026 年第三季度公允价值计入其他全面收益（FVOCI）的金融投资（含智谱、宇树科技）录得 122 亿元公允价值亏损，净资产波动显著放大。</p>
+<p>什么情况会改变结论：核心本地商业经营利润率连续数季回升至 12% 以上、新业务亏损持续收窄且经营现金流恢复至年化 300 亿元以上，或公司重启大规模回购，可上调盈利基准与结论；若外卖或即时零售补贴战再起、海外业务亏损再度扩大、小贷应收贷款出现信用恶化，则会下调估值。</p>
+<h2 id="2-公司业务概况">2. 公司业务概况</h2>
+<ul>
+<li>主营业务：美团是中国领先的一站式本地生活与即时零售科技平台，按两大分部运营——<strong>核心本地商业</strong>（餐饮外卖、美团闪购即时零售、到店、酒店及旅游服务，以及药酒等部分自营商品）与<strong>新业务</strong>（小象超市食杂零售、社区食杂业態“快乐猴”、海外即时配送平台 Keeta、共享单车/电单车及快驴等）。</li>
+<li>行业地位：中国本地生活服务与即时配送龙头；2026 年第三季度单季收入达 1,155.56 亿元创历史新高，核心本地商业收入 782.82 亿元、美团高阶会员规模超过 4,000 万，与超过 2,000 个品牌建立联合会员体系。〔2026 年三季报公告 PDF 第 1、4、5 页〕</li>
+<li>核心资产/核心产品：覆盖全国的即时配送履约网络与调度算法，“美团闪购”“品牌官旗闪电仓”“歪马送酒”“拼好饭”“神抢手”“必吃榜/黑珍珠指南”；AI 领域自研大模型与消费助手“小团”、商家 AI 工作台“妙手平台”；新业务涵盖“小象超市”（85 城运营、9 家线下门店）及海外品牌 Keeta（中国香港、中东沙特、巴西圣保罗）。〔2026 年三季报公告 PDF 第 4—6 页〕</li>
+<li>经营规模：2025 年全年收入 3,648.55 亿元（+8.1%）；2026 年前三季度合计收入 3,112.38 亿元（同比 +14.11%），其中第三季度单季收入 1,155.56 亿元（+21.6%）。〔2025 年年报 PDF 第 212 页；2026 年中期报告 PDF 第 57 页；2026 年三季报公告 PDF 第 1 页〕</li>
+<li>收入结构：2026 年前三季度核心本地商业占总收入约 68.72%（2,138.76 亿元），新业务占约 31.28%（973.62 亿元）；按收入类型看，2026 年起更新列报口径为商家服务、商品销售、配送服务及其他。〔2026 年中期报告 PDF 第 79 页；2026 年三季报公告 PDF 第 2 页〕</li>
+<li>商业模式：核心本地商业以轻资产双边平台交易抽佣、在线营销广告及即时配送履约费为主，兼具高毛利到店酒旅与高频刚需外卖流量入口；新业务中小象超市等偏向重供应链自营商品销售，毛利率显著低于平台佣金/广告业务。</li>
+<li>收入驱动因素：即时配送交易笔数、平均客单价、用户补贴冲减收入的幅度（配送服务收入需扣除无对价用户激励）、商家在线营销投放意愿，以及小象超市与海外 Keeta 扩张节奏。</li>
+<li>利润和现金流驱动因素：行业竞争强度与补贴政策（2025 年补贴战直接令销售及营销开支由 639.75 亿元激增至 1,029.34 亿元，核心本地商业经营利润由 +524.15 亿元逆转为 -69.04 亿元）、骑手履约成本与社保落地、新业务减亏效率、AI 研发投入，以及庞大商户/用户沉淀资金带来的营运资本变化。</li>
+<li>主要财报证据：2026 年第三季度，美团明确指出外卖行业迎来“拐点”——平均客单价同比回升、低价订单占比下降、暑期后补贴趋于理性，带动销售及营销费用率由去年同期 35.6% 骤降至 23.4%，核心本地商业经营利润率由 -21.0% 回升至 +7.3%；新业务经营亏损率由 4.6% 收窄至 3.5%，Keeta 在香港盈利改善且沙特阿拉伯实现全季度盈利。〔2026 年三季报公告 PDF 第 4—6、9、11 页〕</li>
+</ul>
+<h3 id="21-营收结构拆解">2.1 营收结构拆解</h3>
+<p>自 2026 年起，美团更新了收入按性质的列报口径（将原先的“佣金”“在线营销服务”“其他服务及销售”整合重分类为“商家服务”“商品销售”“其他”），并对 2025 年同期比较数作同口径重述；为避免口径混淆，下表同时列示 2025 年全年原口径与 2026 年第三季度新口径。金额单位为亿元人民币。〔2025 年年报 PDF 第 9—10 页；2026 年中期报告 PDF 第 79—80 页；2026 年三季报公告 PDF 第 2—3、11 页〕</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>维度</th><th>项目</th><th align="right">期间</th><th align="right">收入</th><th align="right">收入占比</th><th align="right">同比变化</th><th align="right">毛利率 / 经营利润率</th><th>证据</th></tr></thead><tbody><tr><td>业务分部</td><td>核心本地商业</td><td align="right">2025 年</td><td align="right">2,608.26</td><td align="right">71.49%</td><td align="right">+4.2%</td><td align="right">经营利润率 -2.65%（毛利率未单列）</td><td>2025 年报 PDF 第 9—10 页</td></tr><tr><td>业务分部</td><td>新业务</td><td align="right">2025 年</td><td align="right">1,040.29</td><td align="right">28.51%</td><td align="right">+19.1%</td><td align="right">经营亏损率 -9.69%（毛利率未单列）</td><td>2025 年报 PDF 第 9—10 页</td></tr><tr><td>业务分部</td><td>核心本地商业</td><td align="right">2026Q3</td><td align="right">782.82</td><td align="right">67.74%</td><td align="right">+16.8%</td><td align="right">毛利率 38.97% / 经营利润率 7.3%</td><td>2026 三季报 PDF 第 2—3、11 页</td></tr><tr><td>业务分部</td><td>新业务</td><td align="right">2026Q3</td><td align="right">372.73</td><td align="right">32.26%</td><td align="right">+32.9%</td><td align="right">毛利率 19.67% / 经营亏损率 -3.5%</td><td>2026 三季报 PDF 第 2—3、11 页</td></tr><tr><td>收入性质（新口径）</td><td>商家服务</td><td align="right">2026Q3</td><td align="right">463.53</td><td align="right">40.11%</td><td align="right">+10.7%</td><td align="right">未披露</td><td>2026 三季报 PDF 第 2—3 页</td></tr><tr><td>收入性质（新口径）</td><td>商品销售</td><td align="right">2026Q3</td><td align="right">311.31</td><td align="right">26.94%</td><td align="right">+51.8%</td><td align="right">未披露</td><td>2026 三季报 PDF 第 2—3 页</td></tr><tr><td>收入性质（新口径）</td><td>配送服务</td><td align="right">2026Q3</td><td align="right">298.26</td><td align="right">25.81%</td><td align="right">+29.5%</td><td align="right">未披露</td><td>2026 三季报 PDF 第 2—3 页</td></tr><tr><td>收入性质（新口径）</td><td>其他（含利息收入）</td><td align="right">2026Q3</td><td align="right">82.46</td><td align="right">7.14%</td><td align="right">-14.4%</td><td align="right">未披露</td><td>2026 三季报 PDF 第 2—3 页</td></tr><tr><td>地区</td><td>中国内地及境外</td><td align="right">2025 年 / 2026Q3</td><td align="right">未分地区单列</td><td align="right">未披露</td><td align="right">未披露</td><td align="right">未披露（附注披露主要在中国运营）</td><td>2025 年报 PDF 第 253 页</td></tr><tr><td>渠道</td><td>平台直营及商家生态</td><td align="right">2026Q3</td><td align="right">未按渠道单列</td><td align="right">未披露</td><td align="right">未披露</td><td align="right">未披露（高阶会员 >4,000 万，小象超市 85 城）</td><td>2026 三季报 PDF 第 5 页</td></tr></tbody></table>
+<p>结构含义：第一，收入增长动能正在向高增速、低毛利的自营商品销售（如小象超市、药酒自营，2026Q3 商品销售同比大增 51.8%，占比升至 26.94%）倾斜，这在结构上会压低集团表观毛利率上限，分析盈利时必须分部拆分而非只看合并毛利率。第二，核心本地商业仍是绝对利润与现金奶牛——2026Q3 核心本地商业毛利率 38.97%、经营利润 57.04 亿元，显著高于新业务毛利率 19.67% 及 -13.12 亿元经营亏损；但相较 2024 年全年核心本地商业 20.95% 的经营利润率（524.15 亿元 / 2,502.47 亿元），当前 7.3% 仍处于补贴战后的修复初段。第三，公司未单独拆分海外 Keeta 收入与盈亏金额，海外扩张对估值和现金流的真实拖累仍存在一定信息折价。</p>
+<h3 id="22-手持订单与未来收入可见度">2.2 手持订单与未来收入可见度</h3>
+<p>不适用传统长周期手持订单/backlog 分析：美团属于高频即时消费与本地生活服务平台，交易多在数十分钟至数日内完成履约并确认收入，不存在跨年锁价的长周期工程或装备制造订单。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>项目</th><th align="right">期间</th><th align="right">数量/规模</th><th align="right">金额</th><th>交付/履约时间</th><th>证据</th><th>含义</th></tr></thead><tbody><tr><td>新签/新承接订单</td><td align="right">2026Q3</td><td align="right">不适用</td><td align="right">不适用</td><td>即时/短期履约</td><td>2026 三季报 PDF 第 4—6 页</td><td>高频本地消费不适用长周期新签订单指标</td></tr><tr><td>手持/在手订单</td><td align="right">2026Q3</td><td align="right">不适用</td><td align="right">不适用</td><td>不适用</td><td>2026 三季报 PDF 第 4—6 页</td><td>收入可见度取决于活跃用户、频次与竞争格局</td></tr><tr><td>订单结构</td><td align="right">2026Q3</td><td align="right">未披露具体单量</td><td align="right">不适用</td><td>不适用</td><td>2026 三季报 PDF 第 4 页</td><td>仅定性披露低价订单占比下降、客单价回升</td></tr><tr><td>合同负债/预收款（递延收入 + 交易用户预付款项）</td><td align="right">2026-09-30</td><td align="right">不适用</td><td align="right">递延收入 73.54 亿元；交易用户预付款项 126.47 亿元</td><td>短期履约/核销</td><td>2026 三季报 PDF 第 22 页</td><td>反映商家营销预充、会员费及用户预付余额，不能等同锁定利润</td></tr><tr><td>重要订单风险</td><td align="right">2026Q3</td><td align="right">不适用</td><td align="right">不适用</td><td>即时消费弹性</td><td>2026 三季报 PDF 第 4、14 页</td><td>宏观消费疲软或竞对补贴反复会直接冲击单量与客单价</td></tr></tbody></table>
+<p>合同负债与预收款侧证：截至 2026 年 9 月 30 日，美团递延收入由 2025 年末的 63.23 亿元升至 73.54 亿元（+16.3%），交易用户预付款项由 120.31 亿元升至 126.47 亿元（+5.1%），显示商家预付费及平台资金沉淀保持扩张态势；但这两项资金具有高度流动性，不能替代对消费需求与竞争补贴强度的跟踪。</p>
+<h3 id="23-主要股东与持股变化">2.3 主要股东与持股变化</h3>
+<p>主要股东概况：美团采用同股不同权（A 类股每股 10 票、B 类股每股 1 票）架构，创始人兼董事长王兴截至 2026 年 6 月 30 日持有 515,869,783 股 A 类股份（占 A 类股份 89.08%），联合创始人穆荣均持有 63,283,203 股 A 类股份（占 A 类股份 10.93%）及 60,363,465 股 B 类股份，核心控制权基线保持稳定。</p>
+<p>比较口径：采用港股《证券及期货条例》主要股东及董事权益口径（不适用 A 股前十大股东及股东总数披露），最新完整权益快照为 2026 年 6 月 30 日（<code>2026年中期報告</code> PDF 第 31—35 页），对比 2025 年 12 月 31 日（<code>2025年年報</code> PDF 第 51—55 页），2026 年第三季度业绩公告本期未更新主要股东权益表。</p>
+<p>退出主要股东披露名单：</p>
+<ul>
+<li><strong>JPMorgan Chase &#x26; Co.</strong>：截至 2025 年 12 月 31 日以实益拥有人、投资经理、核准借出代理人等多重身份合计持有 B 类股份好仓 276,898,872 股（占 B 类股份 5.01%）及淡仓 104,042,007 股（1.88%），截至 2026 年 6 月 30 日已退出 5% 以上主要股东披露名单，精确期末持仓未披露，仅能推断其好仓占比降至 B 类股份 5% 披露门槛以下且不能等同清仓，亦需注意其多为客户托管及借贷汇总账户而非单一主动投资者。</li>
+</ul>
+<p>仍具重要披露或股本结构变化：</p>
+<ul>
+<li><strong>BlackRock, Inc.</strong>：截至 2026 年 6 月 30 日通过受控法团持有 B 类股份好仓 349,702,305 股（占 B 类股份 6.25%），较 2025 年末（345,782,523 股、6.25%）增加 3,919,782 股（+1.13%），淡仓由 5,281,000 股（0.10%）大幅降至 867,700 股（0.02%），其好仓比例持平系受同期 B 类总股本扩容摊薄所致。</li>
+<li><strong>穆荣均</strong>：因公司于 2026 年 3 月 5 日注销 2025 年 5 月回购的 3,018,700 股 B 类股份，根据联交所上市规则第 8A.21 条，穆荣均将其通过 Charmway Enterprises 持有的 286,185 股 A 类股份按一比一转换为 B 类股份，使其 A 类股降至 63,283,203 股、B 类股相应增至 47,866,797 股，信托合计持股总数维持 111,150,000 股不变，属于合规防止不同投票权比例被动上升的技术转换，并非减持。</li>
+</ul>
+<p>变化解读：2025 年末至 2026 年 6 月末，美团已发行总股本由 6,111,665,005 股增至 6,174,765,962 股（+1.03%，净增 63,100,957 股），主要因员工股份奖励归属及期权行权发行新股，而 2026 年上半年仅回购 2,924,800 股 B 类股（约 2.00 亿港元，截至 9 月末尚未注销）、第三季度零回购，与 2024 年动用 260.90 亿元大规模回购形成鲜明反差；后续应重点跟踪公司盈利修复后是否重启回购以对冲每年约 1%—1.5% 的股权激励摊薄。〔2025 年报 PDF 第 72—73、221 页；2026 年中期报告 PDF 第 47、107 页；2026 年三季报公告 PDF 第 23 页〕</p>
+<h2 id="3-利润质量">3. 利润质量</h2>
+<p>金额单位为亿元人民币；2021—2025 年取自经审计年报，2026 年前三季度由 2026 年中期报告与 2026 年三季报公告相加推导。〔2022 年报 PDF 第 193 页；2023 年报 PDF 第 207 页；2025 年报 PDF 第 212、220 页；2026 年中期报告 PDF 第 57、65 页；2026 年三季报公告 PDF 第 1、18、20 页〕</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>期间</th><th align="right">营业收入</th><th align="right">归母净利润（IFRS）</th><th align="right">经调整净利润（Non-IFRS）</th><th align="right">经营现金流净额</th><th align="right">经营现金流 / 归母净利润</th></tr></thead><tbody><tr><td>2021 年</td><td align="right">1,791.28</td><td align="right">-235.38</td><td align="right">未摘录</td><td align="right">-40.11</td><td align="right">不适用（亏损）</td></tr><tr><td>2022 年</td><td align="right">2,199.55</td><td align="right">-66.86</td><td align="right">未摘录</td><td align="right">114.11</td><td align="right">不适用（亏损）</td></tr><tr><td>2023 年</td><td align="right">2,767.45</td><td align="right">138.56</td><td align="right">未摘录</td><td align="right">405.22</td><td align="right">292.45%</td></tr><tr><td>2024 年</td><td align="right">3,375.92</td><td align="right">358.07</td><td align="right">437.72</td><td align="right">571.47</td><td align="right">159.60%</td></tr><tr><td>2025 年</td><td align="right">3,648.55</td><td align="right">-233.55</td><td align="right">-186.48</td><td align="right">-138.15</td><td align="right">不适用（亏损）</td></tr><tr><td>2026 年上半年</td><td align="right">1,956.82</td><td align="right">-46.72</td><td align="right">-24.44</td><td align="right">27.19</td><td align="right">不适用（亏损）</td></tr><tr><td>2026 年第三季度（单季）</td><td align="right">1,155.56</td><td align="right">20.70</td><td align="right">18.50</td><td align="right">47.84</td><td align="right">231.08%</td></tr><tr><td>2026 年前三季度（合计）</td><td align="right">3,112.38</td><td align="right">-26.02</td><td align="right">-5.94</td><td align="right">75.03</td><td align="right">不适用（亏损）</td></tr></tbody></table>
+<ul>
+<li>营收趋势：营收韧性极强，五年连续增长，由 2021 年 1,791.28 亿元增至 2025 年 3,648.55 亿元；2026 年前三季度 3,112.38 亿元（同比 +14.11%），其中 Q3 单季 1,155.56 亿元（同比 +21.6%、环比 +10.4%），创单季历史新高，说明补贴战并未破坏美团的交易规模基本盘。</li>
+<li>毛利率趋势：2024 年合并毛利率高达 38.44%，2025 年补贴战冲击下骤降至 30.43%（-8.01 个百分点）；2026 年呈现逐季修复，上半年 31.21%，Q3 进一步回升至 32.61%（较 2025Q3 的 26.04% 改善 6.57 个百分点），但距离 2024 年常态仍有约 5.8 个百分点缺口，其中既有骑手社保与补贴影响，也受低毛利商品销售占比提升的结构性拖累。</li>
+<li>净利率趋势：2024 年归母净利率 10.61%，2025 年受 Q3（-186.32 亿）与 Q4（-151.44 亿）补贴战重创跌至 -6.40%；2026 年 Q1 亏损 68.27 亿元，Q2 扭亏为盈 +21.55 亿元（归母净利率 2.06%），Q3 录得 +20.70 亿元（归母净利率 1.79%），实现连续两个季度盈利，但净利率仍处在低位修复阶段。</li>
+<li>费用率趋势：销售及营销费用率是盈利核心阀门——2024 年为 18.95%，2025 年飙升至 28.21%（2025Q3 峰值达 35.6%），2026Q3 已大幅回落至 23.4%（同比降 12.2 个百分点）；研发费用持续加大，2025 年 259.98 亿元（7.13%），2026Q3 单季 77.22 亿元（+11.3%，占收入 6.7%）重点投向 AI 大模型与工具；一般及行政费用率稳定在 2.9%—3.3%。</li>
+<li>非经常性损益与投资波动（关键提示）：2026Q3 IFRS 经营溢利为 27.41 亿元、净利润为 20.71 亿元，但其中包含 <strong>FVTPL 金融投资公允价值收益 23.47 亿元</strong>及<strong>其他收益净额 10.16 亿元</strong>；剔除投资公允价值收益、股份支付薪酬（19.12 亿元）等项目后的 Non-IFRS 经调整净利润为 18.50 亿元，反而低于 Q2 的 25.24 亿元（环比下降 26.7%）。此外，计入其他全面收益（FVOCI）的战略投资（含智谱、宇树科技）在 2026H1 产生 +224.74 亿元公允价值收益后，于 2026Q3 回吐 -122 亿元公允价值亏损，虽不影响损益表，却真实影响净资产。〔2026 年中期报告 PDF 第 58 页；2026 年三季报公告 PDF 第 10、17 页〕</li>
+<li>归母净利润趋势：美团非控股权益占比极小（2026Q3 仅 29.6 万元），合并净利润几乎全部归属于母公司股东。TTM 归母净利润为 -177.46 亿元（主要被 2025Q4 的 -151.44 亿元和 2026Q1 的 -68.27 亿元拖累）。</li>
+<li>利润质量判断：Q3 经营拐点真实成立（核心本地商业由去年同期亏 140.7 亿逆转为赚 57.0 亿），但单季表观利润高度依赖 23.5 亿元投资公允价值收益，且经调整净利环比回落，盈利质量的完全恢复尚需未来 2—4 个季度核心利润率与主业现金流进一步验证。</li>
+</ul>
+<h2 id="4-现金流质量">4. 现金流质量</h2>
+<h3 id="41-现金流肖像">4.1 现金流肖像</h3>
+<p>单位为亿元人民币。〔2022 年报 PDF 第 199—200 页；2023 年报 PDF 第 213—214 页；2025 年报 PDF 第 220—221 页；2026 年中期报告 PDF 第 65—66 页；2026 年三季报公告 PDF 第 18 页〕</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>期间</th><th align="right">经营现金流</th><th align="right">投资现金流</th><th align="right">筹资现金流</th><th>肖像类型</th><th>判断</th></tr></thead><tbody><tr><td>2022 年</td><td align="right">+114.11</td><td align="right">-147.14</td><td align="right">-99.90</td><td>奶牛型</td><td>走出 2021 年负现金流，但净现金减少</td></tr><tr><td>2023 年</td><td align="right">+405.22</td><td align="right">-246.64</td><td align="right">-27.81</td><td>奶牛型</td><td>盈利释放与现金沉淀最优状态</td></tr><tr><td>2024 年</td><td align="right">+571.47</td><td align="right">+102.05</td><td align="right">-304.15</td><td>老母鸡型</td><td>经营造血极强，理财到期收回叠加 261 亿大额回购</td></tr><tr><td>2025 年</td><td align="right">-138.15</td><td align="right">+297.73</td><td align="right">+212.43</td><td>失血融资补液型</td><td>补贴战致经营失血，靠赎回理财与新增举债维持高现金</td></tr><tr><td>2026 年上半年</td><td align="right">+27.19</td><td align="right">-103.09</td><td align="right">+65.82</td><td>蛮牛型（修复初期）</td><td>经营现金流重回正值，筹资净流入补足资本开支与赎债</td></tr><tr><td>2026 年第三季度</td><td align="right">+47.84</td><td align="right">+50.97</td><td align="right">-99.55</td><td>老母鸡型</td><td>经营获现环比改善，收回理财并净偿还借款约 100 亿元</td></tr></tbody></table>
+<h3 id="42-五大现金流金标准">4.2 五大现金流金标准</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>标准</th><th>结果</th><th>证据</th></tr></thead><tbody><tr><td>经营现金流量净额 > 净利润 > 0</td><td>2026Q3 通过，历史不连续</td><td>2023—2024 年通过（405.22 > 138.57；571.47 > 358.08）；2025 年及 2026H1 净利润为负不通过；2026Q3 47.84 > 20.71 > 0 通过</td></tr><tr><td>销售商品、提供劳务收到的现金 >= 营业收入</td><td>未知（IFRS 间接法不单列）</td><td>国际财务报告准则现金流量表按间接法编制，未单列“销售商品收到的现金”；但应收账款仅占总资产 1.07%，侧证回款质量高</td></tr><tr><td>投资活动现金流量净额 &#x3C; 0</td><td>不连续（受理财进出主导）</td><td>美团长期滚动申赎数百亿至上千亿短期理财投资，2024、2025、2026Q3 投资现金流为正主要系理财到期净收回，并非变卖主业资产</td></tr><tr><td>现金及现金等价物净增加额 > 0</td><td>不连续</td><td>2023—2025 年分别为 +130.77、+369.37、+372.01 亿元；2026H1 为 -10.08 亿元，2026Q3 为 -0.74 亿元（含偿债约 100 亿元）</td></tr><tr><td>期末现金余额 >= 有息负债</td><td>通过</td><td>2026 年 9 月末现金及现金等价物 1,041.43 亿元 > 四科目简式有息负债 798.81 亿元（覆盖率 130.37%）；若加计短期理财 533.84 亿元覆盖率达 197.20%</td></tr></tbody></table>
+<h3 id="43-净利润含金量">4.3 净利润含金量</h3>
+<p>公式：经营活动现金流量净额 / 归母净利润。</p>
+<p>结果：2023 年为 <strong>292.45%</strong>，2024 年为 <strong>159.60%</strong>，2025 年及 2026 年上半年因归母净利润亏损不适用，2026 年第三季度单季为 <strong>231.08%</strong>（47.84 / 20.70）。</p>
+<p>判断：只要美团处于盈利状态，其商业模式具备极强的现金转化能力（商户/用户先付沉淀资金 + 高折旧摊销 + 股份支付非现金费用）。</p>
+<p>结合附注复核重大现金流与投入去向：第一，2025 年经营现金流之所以大幅恶化至 -138.15 亿元，核心是补贴战导致全年除税前亏损 248.38 亿元，同时公司通过净收回短期理财投资约 426.63 亿元（2025 年理财到期/出售 1,274.76 亿 vs 购买 848.13 亿）并净新增借款及票据约 261.68 亿元（所得 422.32 亿减偿还与赎回 160.64 亿），使年末现金及现金等价物反增至 1,067.71 亿元。第二，资本开支（购买或预付物业、厂房及设备与无形资产）由 2023 年 68.80 亿元升至 2024 年 109.99 亿元、2025 年 132.71 亿元，2026 年上半年仍达 65.84 亿元（同比 +18.5%），对应 2024 年近似自由现金流高达 461.47 亿元，而 2025 年降至 -270.86 亿元、2026 年上半年为 -38.65 亿元（2026Q3 公告未单独披露单季资本开支数字，仅说明投资活动净流入 50.97 亿元主要来自理财净流入并部分被资本支出抵销）；可见 2025 年以来设备/前置仓/AI 算力投入维持高位，真正可自由分配的现金流尚在爬坡。第三，2024 年公司动用 260.90 亿元巨额回购，2025 年骤降至 3.65 亿元，2026 年上半年仅回购约 1.998 亿港元且 Q3 暂停回购，同时于 2026 年 4 月赎回 14.814 亿美元 2028 年可换股债券并于 2026 年 Q3 净偿还借款约 100 亿元，反映管理层在补贴战冲击期明显转向“优先保现金与降债、暂缓回购”的防御姿态。〔2025 年报 PDF 第 220—221 页；2026 年中期报告 PDF 第 35、65—66 页；2026 年三季报公告 PDF 第 18—19 页〕</p>
+<h2 id="5-资产负债表四步扫描">5. 资产负债表四步扫描</h2>
+<h3 id="51-资产规模与杠杆">5.1 资产规模与杠杆</h3>
+<ul>
+<li>总资产：截至 2026 年 9 月 30 日为 <strong>3,733.58 亿元</strong>（2025 年末 3,469.10 亿元，年内增长 7.62%）。〔2026 年三季报公告 PDF 第 21 页〕</li>
+<li>总负债：<strong>2,095.73 亿元</strong>（2025 年末 1,959.22 亿元，增长 6.97%）；归母权益 <strong>1,638.42 亿元</strong>（较 2025 年末 1,510.46 亿元增长 8.47%，主要受 2026H1 FVOCI 投资重估大涨推动，Q3 因智谱/宇树科技公允价值回落 122 亿元导致归母权益较 6 月末 1,692.06 亿元缩水 53.65 亿元）。〔2026 年中期报告 PDF 第 59 页；2026 年三季报公告 PDF 第 10、21—22 页〕</li>
+<li>资产负债率：<strong>56.13%</strong>（2025 年末 56.48%），低于非金融企业 70% 的警戒线。</li>
+<li>判断：表观杠杆处于安全区间，且负债中约 <strong>1,138.68 亿元</strong>（占总负债 54.3%）为贸易应付款（384.64 亿）、应付商家款项（289.27 亿）、其他应付款及应计费用（264.76 亿）、交易用户预付款（126.47 亿）及递延收入（73.54 亿）等经营性无息负债，体现了平台对上下游的强议价与资金沉淀优势。</li>
+</ul>
+<h3 id="52-生产资产">5.2 生产资产</h3>
+<ul>
+<li>纳入的生产资产：截至 2026 年 9 月 30 日，物业、厂房及设备（PP&#x26;E，含使用权资产、服务器、单车及前置仓设备等）<strong>450.40 亿元</strong>；无形资产总额 300.65 亿元，但其中绝大多数为并购形成的商誉（2026 年 6 月末商誉净值 277.74 亿元），扣除商誉后的业务合并其他无形资产及软件仅约 23.50 亿元。〔2026 年中期报告 PDF 第 92 页；2026 年三季报公告 PDF 第 21 页〕</li>
+<li>生产资产/总资产：仅按 PP&#x26;E 计算为 <strong>12.06%</strong>；加计非商誉无形资产估算约 <strong>12.7%</strong>；即便连同全部无形资产（含商誉）合计 751.05 亿元也仅占 <strong>20.12%</strong>。</li>
+<li>轻资产或重资产判断：整体仍属<strong>轻资产互联网平台企业</strong>（生产资产占比低于 20%），但需注意 PP&#x26;E 正快速扩张（由 2023 年末 259.78 亿元增至 2026 年 9 月末 450.40 亿元，增幅 73.4%），主要受前置仓、AI 算力服务器与新业务硬件拉动，折旧压力随之抬升（2026Q3 单季 PP&#x26;E 折旧达 31.15 亿元，同比 +19.1%）。</li>
+<li>主要风险：商誉净值 <strong>277.74 亿元</strong>（占 2026 年 6 月末归母权益 <strong>16.41%</strong>、2025 年末 <strong>18.39%</strong>），虽低于 30% 高危红线，但金额庞大且连续多年被列为关键审计事项，若相关现金产生单位盈利能力长期恶化将引发减值风险。</li>
+</ul>
+<h3 id="53-应收与存货质量">5.3 应收与存货质量</h3>
+<ul>
+<li>应收账款及应收票据：截至 2026 年 9 月 30 日，贸易应收款项 <strong>39.79 亿元</strong>（2025 年末 33.23 亿元，+19.75%）；未单列应收票据。</li>
+<li>应收/总资产：<strong>1.07%</strong>，远低于 10% 优秀标准，不存在“白条资产”特征。</li>
+<li>存货：<strong>55.15 亿元</strong>（2025 年末 30.13 亿元，年内大增 <strong>83.06%</strong>），占总资产 <strong>1.48%</strong>；体量虽小，但增速远超营收，直接反映小象超市（扩至 85 城）及药酒自营商品销售规模快速膨胀，生鲜与快消存货跌价管理权重正在上升。</li>
+<li>预付款项、按金及其他资产（重要资产质量排查）：2026 年 9 月末流动项 <strong>297.87 亿元</strong>、非流动项 <strong>19.75 亿元</strong>，合计 317.62 亿元（占总资产 8.51%）。穿透 2025 年报附注 22 可见，其中最大单项为<strong>应收贷款</strong>（流动 177.39 亿元 + 非流动 15.40 亿元 = <strong>192.79 亿元</strong>，较 2024 年末 97.89 亿元近乎翻倍），系美团消费信贷与商家金融业务扩张所致，需持续关注经济波动下的信贷资产质量与拨备计提（2026H1 金融及合同资产减值拨备已由去年同期 1.41 亿元增至 8.02 亿元）。〔2025 年报 PDF 第 310 页；2026 年中期报告 PDF 第 57 页；2026 年三季报公告 PDF 第 21 页〕</li>
+</ul>
+<h3 id="54-货币资金与有息负债">5.4 货币资金与有息负债</h3>
+<ul>
+<li>货币资金与类现金资产：截至 2026 年 9 月 30 日，现金及现金等價物 <strong>1,041.43 亿元</strong>，短期理财投资 <strong>533.84 亿元</strong>，合计自由流动性资产 <strong>1,575.27 亿元</strong>；另有受限制現金 <strong>271.56 亿元</strong>（主要为平台代收商户/用户结算资金，分析流动性时严格剔除，不计入自由现金）。〔2026 年三季报公告 PDF 第 18、21 页〕</li>
+<li>有息负债：截至 2026 年 9 月 30 日，流动借款 86.61 亿元 + 流动应付票据 5.84 亿元 + 非流动借款 250.91 亿元 + 非流动应付票据 455.45 亿元 = 四科目简式有息负债 <strong>798.81 亿元</strong>（较 2025 年末 802.83 亿元基本持平）；若加计租赁负债（流动 29.93 亿元 + 非流动 50.94 亿元 = 80.87 亿元），广义有息债务合计 <strong>879.68 亿元</strong>。此外，报告期后（2026 年 11 月）公司新发行人民币 80 亿元优先票据（45 亿元 2031 年到期、利率 2.50%；35 亿元 2036 年到期、利率 3.10%）。〔2026 年三季报公告 PDF 第 22、24 页〕</li>
+<li>现金债务覆盖：单以现金及现金等價物覆盖四科目有息负债为 <strong>130.37%</strong>，覆盖短期有息债务（92.45 亿元）超过 11 倍；加计短期理财后的净现金（1,575.27 − 798.81）高达 <strong>776.46 亿元</strong>（扣除租赁负债后仍达 695.59 亿元），偿债安全垫极厚。</li>
+<li>存贷双高检查：账面呈现“高现金（含理财 1,575 亿）+ 较高债务（约 799 亿）”特征，但具备清晰商业与跨境架构解释——美团作为开曼注册港股公司，大量经营现金沉淀在境内人民币主体，而境外发债/借款用于离岸美元可转债赎回（2025—2026 年累计赎回近 29.4 亿美元可转债）、2024 年港股回购及 Keeta 海外资金需求，且 2026 年 11 月所发 5 年/10 年期点心债票面利率仅 2.50%—3.10%，未发现指向“虚假现金”的存贷双高矛盾。</li>
+</ul>
+<h2 id="6-杜邦分析与-roe-拆解">6. 杜邦分析与 ROE 拆解</h2>
+<p>公式：ROE = 净利率 × 总资产周转率 × 权益乘数（采用合并净利润、期初期末平均总资产及平均总权益；2026 年前三季度为九个月累计值，未作年化）。〔2023 年报 PDF 第 209 页；2025 年报 PDF 第 212、214 页；2026 年中期报告 PDF 第 57 页；2026 年三季报公告 PDF 第 20—21 页〕</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>指标</th><th align="right">2024 年</th><th align="right">2025 年</th><th align="right">2026 年前三季度（未年化）</th><th>公式/来源</th></tr></thead><tbody><tr><td>合并净利率</td><td align="right">10.61%</td><td align="right">-6.40%</td><td align="right">-0.84%</td><td>合并净利润 / 营业收入</td></tr><tr><td>总资产周转率</td><td align="right">1.094 次</td><td align="right">1.087 次</td><td align="right">0.864 次</td><td>营业收入 / 平均总资产（2023 年末总资产 2,930.30 亿）</td></tr><tr><td>权益乘数</td><td align="right">1.902 倍</td><td align="right">2.074 倍</td><td align="right">2.288 倍</td><td>平均总资产 / 平均总权益（2023 年末总权益约 1,519.60 亿推导复核）</td></tr><tr><td>简式合并 ROE</td><td align="right">22.07%</td><td align="right">-14.43%</td><td align="right">-1.65%</td><td>净利率 × 总资产周转率 × 权益乘数</td></tr></tbody></table>
+<p>经营类型：<strong>周转稳健、净利率决定弹性的轻资产平台型</strong>。2024—2025 年总资产周转率稳定维持在 1.09 次左右，2025 年 ROE 由 +22.07% 骤降至 -14.43% 完全由补贴战拉垮净利率所致，而非资产效率塌方；2026 年前三季度净利率已大幅收窄至 -0.84%（Q3 单季转正至 +1.79%），未来 ROE 能否重回 15% 左右的核心变量仍是核心本地商业经营利润率修复幅度。</p>
+<h2 id="7-实时行情数据">7. 实时行情数据</h2>
+<p>行情快照日期：2026-11-27 16:09:03（港股最近交易日收盘）
+分析日期：2026-11-29
+时效判断：<strong>非当日快照</strong>（距分析日 2 个自然日，未超过 3 个自然日，仍可用于当前估值判断）
+行情来源：腾讯港股行情端点（<code>https://qt.gtimg.cn/q=hk03690</code>）及港元人民币汇率端点（<code>https://qt.gtimg.cn/q=whHKDCNY</code>，2026-11-27 收盘 1 港元 = 0.8496 人民币），原始行情已留存至 <code>reports/03690/quote-20261129.txt</code>。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>项目</th><th align="right">数值</th><th>日期</th><th>来源</th></tr></thead><tbody><tr><td>当前股价</td><td align="right">67.85 港元</td><td>2026-11-27</td><td>腾讯港股行情端点（字段 3）</td></tr><tr><td>总市值</td><td align="right">4,190.08 亿港元（约 3,559.90 亿元人民币）</td><td>2026-11-27</td><td>腾讯行情端点字段 45（按总股本计；字段 44 为 B 股市值 3,797.13 亿港元）</td></tr><tr><td>PE TTM</td><td align="right">-16.20 倍（按本报告 TTM 利润推导约 -20.06 倍）</td><td>2026-11-27</td><td>腾讯行情端点字段 39（亏损致负值，与报表精确 TTM 存在更新时滞差异）</td></tr><tr><td>PB</td><td align="right">2.20 倍（按 2026Q3 归母权益推导约 2.17 倍）</td><td>2026-11-27</td><td>腾讯行情端点字段 58（与最新三季报归母权益口径大致一致）</td></tr><tr><td>当前股息率</td><td align="right">0.00%</td><td>2026-11-27</td><td>腾讯行情端点字段 47（行情源口径未明，但与公司历史上未派息一致）</td></tr><tr><td>预期每股分红</td><td align="right">0.00 港元</td><td>未来 12 个月</td><td>公司分红政策与历史延续（2025 年报及 2026 中报明确不建议派息且无预期派息率）</td></tr><tr><td>预期股息率</td><td align="right">0.00%</td><td>2026-11-27</td><td>预期每股分红 0.00 / 当前股价 67.85</td></tr><tr><td>总股本</td><td align="right">61.7551 亿股（6,175,511,761 股）</td><td>2026-11-27</td><td>腾讯行情端点字段 69（与 2026 年 6 月末已发行 61.7477 亿股基本一致）</td></tr></tbody></table>
+<p>分红口径说明：</p>
+<ul>
+<li>当前股息率：行情源返回 <code>0.00%</code>，虽行情源未披露算法（标为<code>行情源口径未明</code>），但经核对 2021—2025 年年报及 2026 年中期报告，美团上市以来从未宣派现金股息。</li>
+<li>预期每股分红：2025 年年报明确披露董事会不建议派付末期股息且“本公司目前并无预期的派息比率”，2026 年中期报告亦未宣派中期股息，因此按公司政策及历史延续，未来 12 个月预期常规税前每股分红为 <strong>0.00 港元</strong>（不适用股息折现估值；股东回报主要依赖潜在回购，而非现金分红）。〔2025 年报 PDF 第 44 页；2026 年中期报告相关分红披露〕</li>
+</ul>
+<h2 id="8-估值与击球区">8. 估值与击球区</h2>
+<h3 id="81-盈利基准">8.1 盈利基准</h3>
+<ul>
+<li>报告期归母净利润：2024 年 358.07 亿元（盈利峰值）；2025 年 -233.55 亿元（补贴战深亏）；2026 年前三季度 -26.02 亿元（其中 Q2 为 +21.55 亿元、Q3 为 +20.70 亿元）；TTM 归母净利润约 <strong>-177.46 亿元</strong>，因此常规 TTM PE 为负值、直接失效。</li>
+<li>常态化归母净利润假设：<strong>220 亿元人民币</strong>。</li>
+<li>调整理由：美团既不能按 2025 年极端补贴战的巨亏定价，也不能简单按 2024 年垄断式高利润率（核心本地商业经营利润率 20.95%、归母净利 358.07 亿元）外推，因为即时零售与本地生活已进入多巨头常态化竞争阶段，同时骑手社保、Keeta 海外扩张与 AI 研发均为刚性长期支出。假设未来 2—3 年核心本地商业年收入稳步迈向 3,200—3,400 亿元、经营利润率由 2026Q3 的 7.3% 修复至 11%—13%（贡献核心经营利润约 360—420 亿元），扣除新业务年亏约 50—60 亿元、未分配项目/股份支付及 AI 投入约 70—80 亿元及净财务/税负后，常态年化归母净利润落在 200—250 亿元区间具备商业逻辑，本报告取中偏保守值 <strong>220 亿元</strong>作为估值基准（该数值为分析假设，并非公司指引）。</li>
+</ul>
+<h3 id="82-pe-情景估值">8.2 PE 情景估值</h3>
+<p>公式：合理市值（人民币）= 常态化归母净利润 × PE；对应港股市值（港元）= 人民币市值 / 0.8496；每股价值（港元）= 港股市值 / 61.75511761 亿股；理想买入价 = 合理价值 × 70%。</p>
+<p>PE 取值依据：</p>
+<ul>
+<li>行业/商业模式基准：参考稳定成长消费与互联网平台 15—25 倍区间。</li>
+<li>公司质量调整：美团拥有极高的消费频次、强履约网络壁垒和约 776 亿元净现金安全垫，但考虑到 2025 年补贴战暴露的竞争脆弱性、持续股份支付摊薄及海外投入不确定性，估值倍数未给予高成长溢价，而是压低至保守区间的 <strong>12 / 15 / 18 倍</strong>。</li>
+<li>当前 PE TTM 参考：TTM 亏损致 PE 失效；按 220 亿元常态盈利计算，当前 67.85 港元对应常态 PE 约 <strong>16.18 倍</strong>，处于合理与乐观之间。</li>
+<li>历史或同行估值参考：未取得同一时点一致口径的同行与多年历史 PE 分位样本，因此严格停留在保守倍数区间，不作行业溢价论证。</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>情景</th><th align="right">常态利润</th><th align="right">PE</th><th align="right">对应人民币市值</th><th align="right">对应港股市值</th><th align="right">每股价值（港元）</th><th>理由</th></tr></thead><tbody><tr><td>悲观</td><td align="right">220 亿元</td><td align="right">12 倍</td><td align="right">2,640 亿元</td><td align="right">3,107.34 亿港元</td><td align="right">50.32 港元</td><td>竞争反复、利润率修复缓慢及海外减亏不及预期</td></tr><tr><td>合理</td><td align="right">220 亿元</td><td align="right">15 倍</td><td align="right">3,300 亿元</td><td align="right">3,884.18 亿港元</td><td align="right">62.90 港元</td><td>承认本地生活壁垒与净现金底座，保留竞争折价</td></tr><tr><td>乐观</td><td align="right">220 亿元</td><td align="right">18 倍</td><td align="right">3,960 亿元</td><td align="right">4,661.02 亿港元</td><td align="right">75.48 港元</td><td>核心利润率回升至双位数、Keeta 减亏且重启回购</td></tr></tbody></table>
+<h3 id="83-价格分区">8.3 价格分区</h3>
+<p>因理想买入价（44.03 港元）低于悲观价值（50.32 港元），按规则划分互不重叠的五个价格区间：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>分区</th><th align="right">价格范围（港元）</th><th>含义</th></tr></thead><tbody><tr><td>理想买入价</td><td align="right">44.03 港元</td><td>合理价值 62.90 × 70%</td></tr><tr><td>强击球区</td><td align="right">≤ 44.03 港元</td><td>对常态盈利与竞争风险留足 30% 以上安全边际</td></tr><tr><td>保守观察区</td><td align="right">(44.03，50.32] 港元</td><td>介于理想买入价与悲观情景价值之间</td></tr><tr><td>轻仓区</td><td align="right">(50.32，62.90] 港元</td><td>悲观价值至合理价值，仍需承受修复节奏波动</td></tr><tr><td>持有区</td><td align="right">(62.90，75.48] 港元</td><td><strong>当前 67.85 港元所在区间</strong>，合理至乐观情景</td></tr><tr><td>高估/减仓区</td><td align="right">> 75.48 港元</td><td>高于乐观情景，需更高常态利润证据支撑</td></tr></tbody></table>
+<h3 id="84-交叉验证">8.4 交叉验证</h3>
+<ul>
+<li>净现金与投资资产底盘验证：截至 2026 年 9 月末，自由现金及短期理财合计 1,575.27 亿元，扣除四科目有息负债 798.81 亿元后的净现金约 <strong>776.46 亿元</strong>（约 914 亿港元，占当前总市值 21.8%）；此外账面尚持有长期投资资产合计 <strong>678.42 亿元</strong>（FVTPL 283.06 亿 + 权益法投资 145.44 亿含理想汽车 12.66% + FVOCI 249.92 亿含智谱 3.53% 及宇树科技 6.85%）。扣除净现金后，市场给美团主营业务的企业价值约 2,783 亿元人民币，相当于 220 亿元常态盈利的约 12.6 倍，对估值底部形成实质支撑，但也提示一旦盈利不及预期，科技股权公允价值亦可能同步回撤。</li>
+<li>所有者收益 / 自由现金流验证：2024 年近似自由现金流曾高达 461.47 亿元，而 2025 年转负至 -270.86 亿元，2026 年上半年仍为 -38.65 亿元（Q3 单季资本开支未单列），因正处于资本开支高企与盈利恢复初段，暂不以单季数据强行给出 FCF 精确估值。</li>
+<li>股息率隐含价值验证：美团预期每股分红为 0.00 港元（不含特别股息），<strong>不适用</strong>股息率估值法。</li>
+<li>PB 辅助验证：2026 年 9 月末归母每股净资产约 26.53 元人民币（约 31.23 港元），当前股价对应 PB 约 <strong>2.17 倍</strong>（行情源 2.20 倍）；考虑到净资产中包含约 250 亿元高波动 FVOCI 股权投资（单 Q3 即下调 122 亿元）与 278 亿元商誉，PB 仅作参考，不能单独作为低估依据。</li>
+</ul>
+<h2 id="9-主要风险与缺失证据">9. 主要风险与缺失证据</h2>
+<ul>
+<li>财报风险：第一，2026Q3 利润表含 23.47 亿元 FVTPL 投资公允价值收益，主业扣投资后的盈利缓冲仍较薄；第二，FVOCI 战略股权（智谱、宇树科技等）公允价值剧烈波动（2026H1 增 224.7 亿、Q3 跌 122 亿）显著影响净资产稳定性；第三，预付款及其他资产中包含 192.79 亿元（2025 年末）应收贷款，规模近乎翻倍，信贷违约与减值风险需持续监测；第四，277.74 亿元商誉仍具潜在减值敞口；第五，持续的股份支付薪酬（2026Q3 单季 19.12 亿元）在暂停回购期间造成真实股本摊薄。</li>
+<li>业务风险：第一，外卖与即时零售行业竞争虽然在 2026Q3 出现缓和拐点，但竞对随时可能再度发起补贴攻势，压制核心本地商业利润率恢复；第二，全国范围推进骑手职业伤害保障与养老保险补贴会长期抬高履约成本；第三，新业务中小象超市自营扩张带来存货激增与低毛利压力，海外 Keeta 在巴西等新市场仍处高投入阶段，且 AI 大模型（研发年化超 300 亿元）短期商业变现效率尚待验证。</li>
+<li>估值风险：当前估值高度依赖“220 亿元常态归母净利润”能否在未来 2—3 年兑现；若常态净利仅能恢复至 150 亿元，则当前 67.85 港元对应常态 PE 将升至 23.7 倍，明显偏贵。</li>
+<li>缺失证据：2026 年三季报为未经审核业绩公告，未完整披露单季资本开支明细、三季度末商誉单列值、最新应收贷款余额及最新主要股东权益表；同时财报未拆分中国内地与海外 Keeta 的精确收入与损益，亦未完成同一时点互联网同行估值分位横向核验。</li>
+</ul>
+<h2 id="10-后续跟踪指标">10. 后续跟踪指标</h2>
+<ul>
+<li>会改善结论的指标：核心本地商业经营利润率连续数季回升并站稳 12% 以上；剔除 FVTPL 投资波动后的经调整净利润连续环比增长；经营现金流扣除资本开支后的自由现金流恢复正值并迈向年化 250—300 亿元以上；新业务经营亏损率持续低于 3% 且 Keeta 巴西亏损可控；公司重新启动实质性股份回购以对冲 SBC 摊薄。</li>
+<li>会削弱结论的指标：外卖或即时零售补贴战重燃导致销售费用率反弹至 26% 以上；核心本地商业经营利润率回落至 5% 以下；小象超市存货减值或美团小贷应收贷款减值拨备大幅攀升；资本开支因 AI 与海外扩张失控导致净现金快速消耗。</li>
+<li>下一份需要关注的报告或公告：2026 年第四季度及全年业绩公告、2026 年完整年度报告（重点核验审计意见、全年经营现金流、资本开支、最新商誉减值测试、应收贷款明细、最新主要股东权益及回购计划），以及 2026 年 11 月新发 80 亿元优先票据后的债务结构变化。</li>
+</ul>
+<h2 id="11-快速排雷清单">11. 快速排雷清单</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>检查项</th><th>结果</th><th>证据</th></tr></thead><tbody><tr><td>是否为标准无保留审计意见？</td><td>通过</td><td>2021—2025 年连续五年均为罗兵咸永道标准无保留意见（2025 年报 PDF 第 204、211 页）</td></tr><tr><td>经营现金流是否最近三年为正？</td><td><strong>不通过（需重点跟踪）</strong></td><td>2023 年 +405.22 亿、2024 年 +571.47 亿，但 2025 年因补贴战录得 <strong>-138.15 亿元</strong>；2026 年前三季度已回正至 +75.03 亿元</td></tr><tr><td>商誉/净资产是否低于 30%？</td><td>通过（但绝对值较大）</td><td>2026 年 6 月末商誉 277.74 亿元 / 归母权益 1,692.06 亿元 = <strong>16.41%</strong>（2025 年末 18.39%）</td></tr><tr><td>是否不存在存贷双高矛盾？</td><td>通过（需关注离岸融资结构）</td><td>自由现金及短期理财 1,575.27 亿显著高于有息负债 798.81 亿；举债多属低息离岸融资及置换可转债，未见虚假现金矛盾</td></tr><tr><td>应收增速是否没有显著高于营收增速？</td><td>通过（但需关注应收贷款）</td><td>贸易应收款项仅 39.79 亿元、占总资产 1.07%；但附注其他资产中应收贷款 2025 年大增至 192.79 亿元，须单列跟踪</td></tr><tr><td>是否未发现季度/半年数据重大差异、追溯调整或收入确认重述？</td><td>通过（存在列报口径更新）</td><td>未发现会计差错重述；2026 年起更新收入分类列报（商家服务/商品销售/配送服务）并同口径重列 2025 比较期（2026 中报 PDF 第 80 页）</td></tr><tr><td>非金融企业资产负债率是否低于 70%？</td><td>通过</td><td>2026 年 9 月末为 <strong>56.13%</strong>，且超半数为经营性无息应付款与预收款</td></tr><tr><td>是否不属于高生物资产风险的农林牧渔类公司？</td><td>通过</td><td>本地生活与即时零售科技平台</td></tr><tr><td>是否未发现近期异常更换审计机构或延期披露？</td><td>通过</td><td>2021—2025 年持续聘任罗兵咸永道会计师事务所，披露及时</td></tr></tbody></table>
+<p>排雷结论：<strong>高度谨慎下的继续深度分析</strong>（无审计否决项和舞弊硬红旗，但 2025 年经营现金流转负打破了连续三年正现金流的排雷标准，必须持续验证 2026 年盈利与造血修复的持续性）。</p>
+<h2 id="12-审计意见与报表口径">12. 审计意见与报表口径</h2>
+<ul>
+<li>审计意见：2021—2025 年连续五个会计年度均由外部核数师<strong>罗兵咸永道会计师事务所（PwC）<strong>出具</strong>标准无保留审计意见</strong>；2026 年中期报告及 2026 年第三季度业绩公告未经审计（2026Q3 经审计委员会审阅，未经过核数师审计或审阅）。〔2021 年报 PDF 第 164、169 页；2022 年报 PDF 第 187、192 页；2023 年报 PDF 第 201、206 页；2024 年报 PDF 第 198、203 页；2025 年报 PDF 第 204、211 页；2026 年三季报公告 PDF 第 23—24 页〕</li>
+<li>是否通过：通过（无保留意见，未触及一票否决项）。</li>
+<li>关键审计事项：2025 年报独立核数师报告识别三项关键审计事项——<strong>收入确认</strong>（主要责任人 vs 代理人判断及用户激励抵减收入的会计处理）、<strong>商誉减值评估</strong>（277.74 亿元商誉的可收回金额高度依赖五年收入增速、毛利率与折现率假设）及<strong>非上市实体第三级金融投资的公允价值计量</strong>。〔2025 年报 PDF 第 205—207 页〕</li>
+<li>报表口径：全部采用根据《国际财务报告会计准则》（IFRS）编制的<strong>合并财务报表</strong>，不以母公司报表替代；同时对照公司披露的 Non-IFRS 经调整净利润与经调整 EBITDA 辅助判断主业趋势，并在正文明确区分 IFRS 与 Non-IFRS 口径。</li>
+</ul>
+<h2 id="13-造假与会计风险红旗">13. 造假与会计风险红旗</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>红旗</th><th>状态</th><th>证据</th></tr></thead><tbody><tr><td>毛利率显著高于同行且缺乏合理解释</td><td>未发现</td><td>2025 年毛利率 30.43%、2026Q3 32.61%，受竞争与自营占比提升压制，与业务结构吻合</td></tr><tr><td>费用率异常下降</td><td>未发现</td><td>2026Q3 销售费用率由 35.6% 降至 23.4% 与管理层收缩外卖补贴一致，研发与管理费用率保持稳定</td></tr><tr><td>非经营性收益明显支撑利润</td><td><strong>存在（需重点关注）</strong></td><td>2026Q3 归母净利 20.70 亿元中包含 FVTPL 金融投资公允价值收益 23.47 亿元及其他收益净额 10.16 亿元，主业纯利缓冲仍薄</td></tr><tr><td>应收增速 > 营收增速 x 2</td><td>贸易应收未发现；其他应收贷款需关注</td><td>贸易应收仅占总资产 1.07%；但其他资产中消费/商家应收贷款 2025 年由 97.89 亿增至 192.79 亿（+96.9%），增速显著快于营收</td></tr><tr><td>其他应收款金额巨大</td><td><strong>存在（已穿透解释）</strong></td><td>流动预付款、按金及其他资产 297.87 亿元（占资产 7.98%），附注显示约六成为小贷应收贷款及可抵扣增值税、合同资产，未见大股东占款证据</td></tr><tr><td>存货周转下降但毛利率上升</td><td>未发现异常逻辑背离</td><td>存货增 83.1% 对应小象超市扩至 85 城及商品销售大增 51.8%，属自营扩张所致</td></tr><tr><td>在建工程长期不转固</td><td>未发现</td><td>2025 年报附注 15 显示在建工程有明确转固流水（年内转出 40.99 亿元）</td></tr><tr><td>商誉/净资产 > 30%</td><td>未发现</td><td>2026 年 6 月末为 16.41%，低于 30% 警戒线，但仍为关键审计事项</td></tr><tr><td>存贷双高</td><td>未发现虚假现金矛盾</td><td>账面现金及理财 1,575 亿 vs 有息债 799 亿，源于境内经营现金与境外低息融资/可转债赎回架构</td></tr><tr><td>经营现金流与净利润严重背离</td><td>未发现异常虚增利润</td><td>盈利年份（2023—2024、2026Q3）经营现金流均大幅高于净利润；2025 年负现金流与当年巨亏方向一致</td></tr><tr><td>季度/半年数据与年报存在重大差异、追溯调整或收入确认重述</td><td>未发现舞弊重述</td><td>2026 年起优化收入类别列报并同步重列 2025 比较数据，属列报优化而非差错更正</td></tr><tr><td>更换审计机构、延期披露或频繁变更会计政策</td><td>未发现</td><td>2021—2025 年持续聘任罗兵咸永道，按期披露</td></tr></tbody></table>
+<p>造假/会计风险评级：<strong>中等（财务造假风险低，但重大会计估计与公允价值波动风险中等）</strong>——主要风险集中在 277.74 亿元商誉减值估计、合计 678.42 亿元战略及金融投资公允价值计量（尤其是第三级非上市股权与锁定期科技股权），以及消费信贷应收贷款减值计提。</p>
+<h2 id="14-附录使用的财报文件">14. 附录：使用的财报文件</h2>
+<p>默认范围说明：本次分析覆盖美团（03690.HK）最近五个完整年度经审计年报（2021—2025 年）、最新完整中期报告（2026 年中期报告）以及最新一期定期业绩披露（截至 2026 年 9 月 30 日止三个月业绩公告）；所有 PDF 原件均直接下载自香港交易所披露易（HKEXnews），分析截止日为 2026-11-29。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>文件</th><th align="right">期间</th><th>类型</th><th>来源</th><th>分析作用</th></tr></thead><tbody><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0419/2022041900542_c.pdf">2021年年報</a></td><td align="right">2021 年</td><td>年报</td><td>交易所（HKEXnews）</td><td>五年审计基线与历史起点</td></tr><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0424/2023042400043_c.pdf">2022年年報</a></td><td align="right">2022 年</td><td>年报</td><td>交易所（HKEXnews）</td><td>2021—2022 损益与现金流核对</td></tr><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042900116_c.pdf">2023年年報</a></td><td align="right">2023 年</td><td>年报</td><td>交易所（HKEXnews）</td><td>盈利拐点、2023 资产负债与现金流</td></tr><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042800236_c.pdf">2024年年報</a></td><td align="right">2024 年</td><td>年报</td><td>交易所（HKEXnews）</td><td>盈利峰值基线与审计核验</td></tr><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400180_c.pdf">2025年年報</a></td><td align="right">2025 年</td><td>年报</td><td>交易所（HKEXnews）</td><td>主审计基准、附注穿透、2024—2025 完整三表与主要股东基线</td></tr><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900008_c.pdf">2026年中期報告</a></td><td align="right">2026 年上半年</td><td>半年报</td><td>交易所（HKEXnews）</td><td>2026H1 三表、最新商誉明细、最新主要股东与回购数据</td></tr><tr><td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700342_c.pdf">截至2026年9月30日止三個月業績公告</a></td><td align="right">2026 年第三季度</td><td>季报（业绩公告）</td><td>交易所（HKEXnews）</td><td>最新经营拐点、Q3 损益/现金流、9 月末资产负债表与期后发债事项</td></tr></tbody></table>
+<h2 id="15-附录pdf-解析质量">15. 附录：PDF 解析质量</h2>
+<ul>
+<li>PDF 转文本后端：<code>pdftotext</code>（保留版面布局并输出逐页 JSON 分块文件 <code>.pages.json</code>）。</li>
+<li>是否有页级引用：是，全部 7 份官方 PDF 均具备完整 PDF 文件页码索引（正文所引页码均为 PDF 文件页序，因封面与目录偏移可能较印刷页码大 1 页）。</li>
+<li>表格质量：7 份港交所电子原件均为原生文字 PDF，非扫描图片页，三张主表、分部财务表、Non-IFRS 调节表、主要股东表及关键附注提取清晰、数字对齐准确。</li>
+<li>缺失或薄弱部分：2026 年第三季度文件为未经审核业绩公告（非完整季报），未披露单季现金流量表全科目明细（特别是单季资本开支）、9 月末商誉拆分值及三季度末最新主要股东名单；部分细项依托 2026 年中期报告与 2025 年报附注衔接核验。</li>
+<li>人工核对位置：已逐项交叉核对 2025 年报第 204—221 页、2026 年中期报告第 31—36/47/57—66/79—80/92/107 页及 2026 年三季报公告全文第 1—27 页，确保关键数字与同比/环比勾稽无误。</li>
+</ul>
+<h2 id="16-附录关键数据来源表">16. 附录：关键数据来源表</h2>
+<p>本表仅列示财报原始披露数字（除每股及百分比外，金额单位统一折算为亿元人民币，保留两位小数；原始报表计量单位为人民币千元）。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>指标</th><th align="right">期间</th><th align="right">数值</th><th>来源文件</th><th>页码/位置</th><th>备注</th></tr></thead><tbody><tr><td>营业收入</td><td align="right">2024 年 / 2025 年</td><td align="right">3,375.92 / 3,648.55</td><td>2025 年年报</td><td>PDF 第 212 页</td><td>经审计合并口径</td></tr><tr><td>营业收入</td><td align="right">2026H1 / 2026Q3</td><td align="right">1,956.82 / 1,155.56</td><td>2026 中报 / 2026 三季报</td><td>PDF 第 57 页 / 第 1、20 页</td><td>未经审计合并口径</td></tr><tr><td>归母净利润</td><td align="right">2024 年 / 2025 年</td><td align="right">358.07 / -233.55</td><td>2025 年年报</td><td>PDF 第 212 页</td><td>本公司权益持有人应占</td></tr><tr><td>归母净利润</td><td align="right">2026H1 / 2026Q3</td><td align="right">-46.72 / 20.70</td><td>2026 中报 / 2026 三季报</td><td>PDF 第 57 页 / 第 20 页</td><td>Q2 单季 +21.55 亿，Q3 +20.70 亿</td></tr><tr><td>经调整净利润（Non-IFRS）</td><td align="right">2024 年 / 2025 年</td><td align="right">437.72 / -186.48</td><td>2025 年年报</td><td>PDF 第 27、34 页</td><td>非国际财务报告准则计量</td></tr><tr><td>经调整净利润（Non-IFRS）</td><td align="right">2026H1 / 2026Q3</td><td align="right">-24.44 / 18.50</td><td>2026 中报 / 2026 三季报</td><td>PDF 第 5 页 / 第 1、17 页</td><td>Q2 单季 25.24 亿，Q3 18.50 亿</td></tr><tr><td>经营活动现金流量净额</td><td align="right">2024 年 / 2025 年</td><td align="right">571.47 / -138.15</td><td>2025 年年报</td><td>PDF 第 220 页</td><td>经审计</td></tr><tr><td>经营活动现金流量净额</td><td align="right">2026H1 / 2026Q3</td><td align="right">27.19 / 47.84</td><td>2026 中报 / 2026 三季报</td><td>PDF 第 65 页 / 第 18 页</td><td>未经审计</td></tr><tr><td>总资产</td><td align="right">2025-12-31 / 2026-09-30</td><td align="right">3,469.10 / 3,733.58</td><td>2026 三季报</td><td>PDF 第 21 页</td><td>原始披露</td></tr><tr><td>总负债</td><td align="right">2025-12-31 / 2026-09-30</td><td align="right">1,959.22 / 2,095.73</td><td>2026 三季报</td><td>PDF 第 22 页</td><td>原始披露</td></tr><tr><td>归母权益 / 总权益</td><td align="right">2026-09-30</td><td align="right">1,638.42 / 1,637.84</td><td>2026 三季报</td><td>PDF 第 21 页</td><td>非控股权益 -0.57 亿</td></tr><tr><td>现金及现金等价物 / 短期理财投资</td><td align="right">2026-09-30</td><td align="right">1,041.43 / 533.84</td><td>2026 三季报</td><td>PDF 第 18、21 页</td><td>不含受限制现金 271.56 亿</td></tr><tr><td>有息负债组成（流动借款/流动票据/非流动借款/非流动票据）</td><td align="right">2026-09-30</td><td align="right">86.61 / 5.84 / 250.91 / 455.45</td><td>2026 三季报</td><td>PDF 第 22 页</td><td>另含租赁负债流动 29.93 亿 + 非流动 50.94 亿</td></tr><tr><td>商誉</td><td align="right">2025-12-31 / 2026-06-30</td><td align="right">277.74 / 277.74</td><td>2025 年报 / 2026 中报</td><td>PDF 第 282 页 / 第 92 页</td><td>2026Q3 未单拆商誉（无形资产总额 300.65 亿）</td></tr><tr><td>贸易应收款项</td><td align="right">2025-12-31 / 2026-09-30</td><td align="right">33.23 / 39.79</td><td>2026 三季报</td><td>PDF 第 21 页</td><td>未单列应收票据</td></tr><tr><td>存货</td><td align="right">2025-12-31 / 2026-09-30</td><td align="right">30.13 / 55.15</td><td>2026 三季报</td><td>PDF 第 21 页</td><td>原始披露</td></tr><tr><td>物业、厂房及设备</td><td align="right">2025-12-31 / 2026-09-30</td><td align="right">387.05 / 450.40</td><td>2026 三季报</td><td>PDF 第 21 页</td><td>原始披露</td></tr><tr><td>购买或预付物业、厂房及设备与无形资产</td><td align="right">2024 年 / 2025 年 / 2026H1</td><td align="right">109.99 / 132.71 / 65.84</td><td>2025 年报 / 2026 中报</td><td>PDF 第 220 页 / 第 65 页</td><td>2026Q3 未单列</td></tr><tr><td>购回或注销普通股现金支出</td><td align="right">2024 年 / 2025 年 / 2026H1</td><td align="right">260.90 / 3.65 / 0.0009（6 月回购约 2.00 亿港元）</td><td>2025 年报 / 2026 中报</td><td>PDF 第 221 页 / 第 47、66 页</td><td>2026Q3 零回购</td></tr><tr><td>常规每股现金分红及预测依据</td><td align="right">2025 年末期 / 2026 年中期</td><td align="right">0.00 / 0.00</td><td>2025 年报 / 2026 中报</td><td>PDF 第 44 页等</td><td>明确不派息且无预期派息率</td></tr></tbody></table>
+<h2 id="17-附录派生指标与计算公式">17. 附录：派生指标与计算公式</h2>
+<p>以下全部以报表原始千元精度计算后适度取整；组成项出处见第 16 节。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>指标</th><th>公式</th><th align="right">结果</th><th>组成项证据</th></tr></thead><tbody><tr><td>四科目简式有息负债（2026-09-30）</td><td>流动借款 86.61 + 流动应付票据 5.84 + 非流动借款 250.91 + 非流动应付票据 455.45</td><td align="right">798.81 亿元</td><td>2026 三季报 PDF 第 22 页（含租赁负债 80.87 亿则合计 879.68 亿）</td></tr><tr><td>自由流动性资产 / 净现金（2026-09-30）</td><td>（现金及现金等价物 1,041.43 + 短期理财 533.84） − 四科目有息负债 798.81</td><td align="right">1,575.27 亿元 / 净现金 776.46 亿元</td><td>2026 三季报 PDF 第 21—22 页（剔除受限制现金 271.56 亿）</td></tr><tr><td>现金债务覆盖率（2026-09-30）</td><td>现金及现金等价物 1,041.43 / 四科目有息负债 798.81</td><td align="right">130.37%</td><td>2026 三季报 PDF 第 21—22 页（含短期理财覆盖率 197.20%）</td></tr><tr><td>近似自由现金流</td><td>经营现金流净额 − 购买或预付长期资产支付现金</td><td align="right">2024 年 +461.47 亿；2025 年 -270.86 亿；2026H1 -38.65 亿</td><td>2025 年报 PDF 第 220 页；2026 中报 PDF 第 65 页</td></tr><tr><td>现金转换率</td><td>经营活动现金流量净额 / 归母净利润</td><td align="right">2024 年 159.60%；2026Q3 231.08%</td><td>2025 年报 PDF 第 212、220 页；2026 三季报 PDF 第 18、20 页</td></tr><tr><td>资产负债率（2026-09-30）</td><td>总负债 2,095.73 / 总资产 3,733.58</td><td align="right">56.13%</td><td>2026 三季报 PDF 第 21—22 页</td></tr><tr><td>商誉/归母权益（2026-06-30）</td><td>商誉 277.74 / 归母权益 1,692.06</td><td align="right">16.41%</td><td>2026 中报 PDF 第 59、92 页</td></tr><tr><td>2026 年前三季度营业收入 / 归母净利润</td><td>2026H1 + 2026Q3</td><td align="right">3,112.38 亿元 / -26.02 亿元</td><td>2026 中报 PDF 第 57 页；2026 三季报 PDF 第 20 页</td></tr><tr><td>TTM 归母净利润（2025Q4—2026Q3）</td><td>2025 全年 (-233.55) + 2026 前三季 (-26.02) − 2025 前三季 (-82.11)</td><td align="right">-177.46 亿元</td><td>2025 年报 PDF 第 212 页；2026 中报 PDF 第 57 页；2026 三季报 PDF 第 20 页</td></tr><tr><td>人民币折算总市值（2026-11-27）</td><td>总市值 4,190.08 亿港元 × 汇率 0.8496</td><td align="right">3,559.90 亿元人民币</td><td>腾讯港股行情与汇率端点</td></tr><tr><td>常态盈利 PE</td><td>人民币总市值 3,559.90 / 常态归母净利假设 220</td><td align="right">16.18 倍</td><td>220 亿元为分析假设</td></tr><tr><td>情景每股价值（港元）</td><td>（220 × 情景 PE / 0.8496） / 61.75511761</td><td align="right">50.32 / 62.90 / 75.48 港元</td><td>悲观 12x / 合理 15x / 乐观 18x</td></tr><tr><td>理想买入价（港元）</td><td>合理价值 62.90 × 70%</td><td align="right">44.03 港元</td><td>30% 安全边际假设</td></tr><tr><td>归母每股净资产与推导 PB</td><td>（归母权益 1,638.42 / 61.7551）/ 0.8496 = 31.23 港元；67.85 / 31.23</td><td align="right">31.23 港元 / 2.17 倍</td><td>2026 三季报 PDF 第 21 页；2026-11-27 收盘价</td></tr><tr><td>预期每股分红与预期股息率</td><td>0.00 / 67.85</td><td align="right">0.00 港元 / 0.00%</td><td>2025 年报及 2026 中报明确不派息且无预期派息率</td></tr></tbody></table></article><hr class="my-8 border-dashed"><div id="btt-btn-container" class="fixed inset-e-4 bottom-8 z-50 md:sticky md:inset-e-auto md:float-end md:me-1 translate-y-14 opacity-0 transition duration-500"><button data-button="back-to-top" class="group bg-background relative px-2 py-1 size-14 rounded-full shadow-xl md:h-8 md:w-fit md:rounded-md md:shadow-none md:focus-visible:rounded-none md:bg-background/35 md:bg-clip-padding md:backdrop-blur-lg"><span id="progress-indicator" class="absolute inset-0 -z-10 block size-14 scale-110 rounded-full bg-transparent md:hidden md:h-8 md:rounded-md"></span><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block rotate-90 md:hidden" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M5 12h14M5 12l6 6M5 12l6-6" /></svg><span class="group-hover:text-accent sr-only text-sm md:not-sr-only"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-4" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M12 5v14M16 9l-4-4M8 9l4-4" /></svg>回到顶部</span></button></div><script data-astro-rerun>
+  function backToTop() {
+    const rootElement = document.documentElement;
+    const btnContainer = document.querySelector("#btt-btn-container");
+    const backToTopBtn = document.querySelector("[data-button='back-to-top']");
+    const progressIndicator = document.querySelector("#progress-indicator");
+
+    if (!rootElement || !btnContainer || !backToTopBtn || !progressIndicator)
+      return;
+
+    backToTopBtn.addEventListener("click", () => {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    });
+
+    let lastVisible = null;
+    function handleScroll() {
+      const scrollTotal = rootElement.scrollHeight - rootElement.clientHeight;
+      const scrollTop = rootElement.scrollTop;
+      const scrollPercent = Math.floor((scrollTop / scrollTotal) * 100);
+
+      progressIndicator.style.setProperty(
+        "background-image",
+        `conic-gradient(var(--accent), var(--accent) ${scrollPercent}%, transparent ${scrollPercent}%)`
+      );
+
+      const isVisible = scrollTop / scrollTotal > 0.3;
+
+      if (isVisible !== lastVisible) {
+        btnContainer.classList.toggle("opacity-100", isVisible);
+        btnContainer.classList.toggle("translate-y-0", isVisible);
+        btnContainer.classList.toggle("opacity-0", !isVisible);
+        btnContainer.classList.toggle("translate-y-14", !isVisible);
+        lastVisible = isVisible;
+      }
+    }
+
+    let ticking = false;
+    document.addEventListener("scroll", () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          handleScroll();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+  }
+  backToTop();
+</script><ul class="mt-4 mb-8 flex flex-wrap gap-4 sm:my-8"><li><a data-astro-transition-scope="astro-bztu2lml-1" href="/tags/others/" class="flex items-center gap-0.5 border-foreground border-b-2 border-dashed hover:border-accent hover:text-accent hover:-mt-0.5 focus-visible:text-accent focus-visible:border-none text-sm"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="opacity-80 size-4" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M5 9h14M5 15h14M11 4 7 20M17 4l-4 16" /></svg>others</a></li></ul><div class="flex flex-none flex-col items-center justify-center gap-1 md:items-start"><span class="italic">分享：</span><div class="text-center"><a href="https://x.com/intent/post?url=https://kowloonzh.github.io/posts/meituan-2026-q3/" title="分享到 X" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m4 4 11.733 16H20L8.267 4zM4 20l6.768-6.768m2.46-2.46L20 4" /></svg><span class="sr-only">分享到 X</span></a><a href="https://t.me/share/url?url=https://kowloonzh.github.io/posts/meituan-2026-q3/" title="分享到 Telegram" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m15 10-4 4 6 6 4-16-18 7 4 2 2 6 3-4" /></svg><span class="sr-only">分享到 Telegram</span></a><a href="mailto:?subject=See%20this%20post&amp;body=https://kowloonzh.github.io/posts/meituan-2026-q3/" title="通过邮件分享" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m3 7 9 6 9-6" /></svg><span class="sr-only">通过邮件分享</span></a></div></div><hr class="my-8 border-dashed"><div data-pagefind-ignore class="my-8 grid grid-cols-1 gap-6 sm:grid-cols-2"><a href="/posts/zijin-2026-q3/" class="flex w-full gap-1 hover:opacity-75"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block flex-none rtl:rotate-180" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M5 12h14M5 12l6 6M5 12l6-6" /></svg><div><span>上一篇</span><div class="text-accent/85 text-sm">紫金矿业 2026 年三季报深度分析</div></div></a></div></main><footer class="app-layout mt-auto"><div class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"><div class="flex flex-wrap items-center gap-1"><a href="https://github.com/kowloonzh" title="井久 on Github" class="group inline-flex items-center gap-1 hover:text-accent p-2 hover:rotate-6 sm:p-1"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" /></svg><span class="sr-only">井久 on Github</span></a><a href="mailto:kowloonzh@gmail.com" title="Send an email to 井久" class="group inline-flex items-center gap-1 hover:text-accent p-2 hover:rotate-6 sm:p-1"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m3 7 9 6 9-6" /></svg><span class="sr-only">Send an email to 井久</span></a></div><div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row"><span>Copyright &#169; 2026</span><span class="hidden sm:inline">&nbsp;|&nbsp;</span><span>保留所有权利。</span></div></div></footer><script type="module">var e=`theme`,t=`light`,n=`dark`;function r(){return localStorage.getItem(e)||(window.matchMedia(`(prefers-color-scheme: dark)`).matches?n:t)}var i=window.__theme?.value??r();function a(){localStorage.setItem(e,i),o()}function o(){let e=document.firstElementChild;e?.setAttribute(`data-theme`,i),e?.classList.toggle(`dark`,i===n),document.querySelector(`#theme-btn`)?.setAttribute(`aria-label`,i);let t=window.getComputedStyle(document.body).backgroundColor;document.querySelector(`meta[name='theme-color']`)?.setAttribute(`content`,t)}function s(){o(),document.querySelector(`#theme-btn`)?.addEventListener(`click`,()=>{i=i===t?n:t,a()})}s(),document.addEventListener(`astro:after-swap`,s),document.addEventListener(`astro:before-swap`,e=>{let t=document.querySelector(`meta[name='theme-color']`)?.getAttribute(`content`);t&&e.newDocument.querySelector(`meta[name='theme-color']`)?.setAttribute(`content`,t)}),window.matchMedia(`(prefers-color-scheme: dark)`).addEventListener(`change`,({matches:e})=>{i=e?n:t,a()});</script></body></html><script data-astro-rerun>
+  function createProgressBar() {
+    const progressContainer = document.createElement("div");
+    progressContainer.className =
+      "progress-container fixed top-0 z-10 h-1 w-full bg-background";
+
+    const progressBar = document.createElement("div");
+    progressBar.className = "progress-bar h-1 w-0 bg-accent";
+    progressBar.id = "myBar";
+
+    progressContainer.appendChild(progressBar);
+    document.body.appendChild(progressContainer);
+  }
+  createProgressBar();
+
+  function updateScrollProgress() {
+    document.addEventListener("scroll", () => {
+      const winScroll =
+        document.body.scrollTop || document.documentElement.scrollTop;
+      const height =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      if (document) {
+        const myBar = document.getElementById("myBar");
+        if (myBar) {
+          myBar.style.width = scrolled + "%";
+        }
+      }
+    });
+  }
+  updateScrollProgress();
+
+  function addHeadingLinks() {
+    const headings = Array.from(
+      document.querySelectorAll("h2, h3, h4, h5, h6")
+    );
+    for (const heading of headings) {
+      heading.classList.add("group");
+      const link = document.createElement("a");
+      link.className =
+        "heading-link ms-2 no-underline opacity-75 md:opacity-0 md:group-hover:opacity-100 md:focus:opacity-100";
+      link.href = "#" + heading.id;
+
+      const span = document.createElement("span");
+      span.ariaHidden = "true";
+      span.innerText = "#";
+      link.appendChild(span);
+      heading.appendChild(link);
+    }
+  }
+  addHeadingLinks();
+
+  function attachCopyButtons() {
+    const copyButtonLabel = "Copy";
+    const codeBlocks = Array.from(document.querySelectorAll("pre"));
+
+    for (const codeBlock of codeBlocks) {
+      const wrapper = document.createElement("div");
+      wrapper.style.position = "relative";
+
+      const computedStyle = getComputedStyle(codeBlock);
+      const hasFileNameOffset =
+        computedStyle.getPropertyValue("--file-name-offset").trim() !== "";
+
+      const topClass = hasFileNameOffset
+        ? "top-(--file-name-offset)"
+        : "-top-3";
+
+      const copyButton = document.createElement("button");
+      copyButton.className = `copy-code absolute end-3 ${topClass} rounded bg-muted border border-muted px-2 py-1 text-xs leading-4 text-foreground font-medium`;
+      copyButton.innerHTML = copyButtonLabel;
+      codeBlock.setAttribute("tabindex", "0");
+      codeBlock.appendChild(copyButton);
+
+      codeBlock?.parentNode?.insertBefore(wrapper, codeBlock);
+      wrapper.appendChild(codeBlock);
+
+      copyButton.addEventListener("click", async () => {
+        await copyCode(codeBlock, copyButton);
+      });
+    }
+
+    async function copyCode(block, button) {
+      const code = block.querySelector("code");
+      const text = code?.innerText;
+
+      await navigator.clipboard.writeText(text ?? "");
+
+      button.innerText = "Copied";
+
+      setTimeout(() => {
+        button.innerText = copyButtonLabel;
+      }, 700);
+    }
+  }
+  attachCopyButtons();
+
+  /** Accessible image lightbox for article images. */
+  function initLightbox() {
+    const article = document.getElementById("article");
+    if (!article) return;
+
+    const prefersReducedMotion = () =>
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let overlay = null;
+    let lastFocused = null;
+
+    // Defer attribute mutations so they don't push the LCP timestamp.
+    // Event listeners below use delegation and don't need the attributes to exist yet.
+    requestAnimationFrame(() => {
+      const images = Array.from(article.querySelectorAll("img"));
+      for (const image of images) {
+        if (image.closest("a")) continue;
+        image.setAttribute("role", "button");
+        image.setAttribute("tabindex", "0");
+        image.setAttribute("aria-haspopup", "dialog");
+        image.setAttribute(
+          "aria-label",
+          image.alt ? `Zoom image: ${image.alt}` : "Zoom image"
+        );
+      }
+    });
+
+    function open(src, alt, trigger) {
+      if (overlay) return;
+      lastFocused = trigger ?? document.activeElement;
+
+      overlay = document.createElement("div");
+      overlay.setAttribute("role", "dialog");
+      overlay.setAttribute("aria-modal", "true");
+      overlay.setAttribute(
+        "aria-label",
+        alt ? `Image preview: ${alt}` : "Image preview"
+      );
+      overlay.className =
+        "fixed inset-0 z-50 flex cursor-zoom-out items-center justify-center bg-black/70 backdrop-blur-sm opacity-0 transition-opacity duration-200 motion-reduce:transition-none";
+
+      const closeButton = document.createElement("button");
+      closeButton.type = "button";
+      closeButton.setAttribute("aria-label", "Close image preview");
+      closeButton.className =
+        "absolute end-4 top-4 rounded p-2 text-3xl leading-none text-white";
+      closeButton.innerHTML = "&#10005;";
+      closeButton.addEventListener("click", close);
+
+      const image = document.createElement("img");
+      image.src = src;
+      image.alt = "";
+      image.className =
+        "max-h-[90dvh] max-w-[90dvw] cursor-default object-contain";
+
+      overlay.append(closeButton, image);
+      overlay.addEventListener("click", e => {
+        if (e.target === overlay && currentScale <= 1) close();
+      });
+
+      let currentScale = 1;
+      let translateX = 0;
+      let translateY = 0;
+      let initialDist = 0;
+      let initialScale = 1;
+      let panStartX = 0;
+      let panStartY = 0;
+      let panStartTranslateX = 0;
+      let panStartTranslateY = 0;
+      let lastTapTime = 0;
+
+      function applyTransform() {
+        image.style.transform = `scale(${currentScale}) translate(${translateX}px, ${translateY}px)`;
+      }
+
+      function resetTransform() {
+        currentScale = 1;
+        translateX = 0;
+        translateY = 0;
+        image.style.transform = "";
+      }
+
+      overlay.addEventListener(
+        "touchstart",
+        e => {
+          const t = e.touches;
+          if (t.length === 2) {
+            initialDist = Math.hypot(
+              t[1].clientX - t[0].clientX,
+              t[1].clientY - t[0].clientY
+            );
+            initialScale = currentScale;
+          } else if (t.length === 1) {
+            const now = Date.now();
+            if (now - lastTapTime < 300) {
+              e.preventDefault();
+              if (currentScale > 1) {
+                resetTransform();
+              } else {
+                currentScale = 2;
+                translateX = 0;
+                translateY = 0;
+                applyTransform();
+              }
+              lastTapTime = 0;
+              panStartX = t[0].clientX;
+              panStartY = t[0].clientY;
+              panStartTranslateX = translateX;
+              panStartTranslateY = translateY;
+            } else {
+              lastTapTime = now;
+              if (currentScale > 1) {
+                panStartX = t[0].clientX;
+                panStartY = t[0].clientY;
+                panStartTranslateX = translateX;
+                panStartTranslateY = translateY;
+              }
+            }
+          }
+        },
+        { passive: false }
+      );
+
+      overlay.addEventListener(
+        "touchmove",
+        e => {
+          const t = e.touches;
+          if (t.length === 2) {
+            e.preventDefault();
+            const dist = Math.hypot(
+              t[1].clientX - t[0].clientX,
+              t[1].clientY - t[0].clientY
+            );
+            currentScale = Math.min(
+              4,
+              Math.max(1, initialScale * (dist / initialDist))
+            );
+            applyTransform();
+          } else if (t.length === 1) {
+            if (currentScale > 1) {
+              e.preventDefault();
+              translateX =
+                panStartTranslateX + (t[0].clientX - panStartX) / currentScale;
+              translateY =
+                panStartTranslateY + (t[0].clientY - panStartY) / currentScale;
+              const maxX = Math.max(
+                0,
+                (image.clientWidth - overlay.clientWidth / currentScale) / 2
+              );
+              const maxY = Math.max(
+                0,
+                (image.clientHeight - overlay.clientHeight / currentScale) / 2
+              );
+              translateX = Math.min(maxX, Math.max(-maxX, translateX));
+              translateY = Math.min(maxY, Math.max(-maxY, translateY));
+              applyTransform();
+            } else {
+              e.preventDefault();
+            }
+          }
+        },
+        { passive: false }
+      );
+
+      overlay.addEventListener("touchend", e => {
+        if (e.touches.length === 0 && currentScale <= 1.05) {
+          resetTransform();
+        }
+      });
+
+      overlay.addEventListener("touchcancel", e => {
+        if (e.touches.length === 0 && currentScale <= 1.05) {
+          resetTransform();
+        }
+      });
+
+      document.body.appendChild(overlay);
+      document.body.style.overflow = "hidden";
+      document.addEventListener("keydown", onKeyDown);
+      window.__closeLightbox = close;
+
+      requestAnimationFrame(() => overlay?.classList.add("opacity-100"));
+      closeButton.focus();
+    }
+
+    function close() {
+      if (!overlay) return;
+      const el = overlay;
+      overlay = null;
+      window.__closeLightbox = null;
+
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = "";
+      lastFocused?.focus();
+      lastFocused = null;
+
+      if (prefersReducedMotion()) {
+        el.remove();
+        return;
+      }
+      const remove = () => el.remove();
+      el.addEventListener("transitionend", remove, { once: true });
+      setTimeout(remove, 250); // fallback in case transitionend never fires
+      el.classList.remove("opacity-100");
+    }
+
+    function onKeyDown(e) {
+      if (e.key === "Escape") {
+        close();
+      } else if (e.key === "Tab") {
+        trapFocus(e);
+      }
+    }
+
+    // Keep keyboard focus inside the open dialog.
+    function trapFocus(e) {
+      if (!overlay) return;
+      const focusables = overlay.querySelectorAll(
+        'a[href], button, [tabindex]:not([tabindex="-1"])'
+      );
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+
+    function triggerFromEvent(e) {
+      const image = e.target.closest("img");
+      if (!image || !article.contains(image) || image.closest("a")) return null;
+      return image;
+    }
+
+    function activate(image) {
+      open(image.currentSrc || image.src, image.alt, image);
+    }
+
+    article.addEventListener("click", e => {
+      const image = triggerFromEvent(e);
+      if (!image) return;
+      e.preventDefault();
+      activate(image);
+    });
+
+    article.addEventListener("keydown", e => {
+      if (e.key !== "Enter" && e.key !== " " && e.key !== "Spacebar") return;
+      const image = triggerFromEvent(e);
+      if (!image) return;
+      e.preventDefault();
+      activate(image);
+    });
+  }
+  initLightbox();
+
+  if (!window.__lightboxSwapBound) {
+    window.__lightboxSwapBound = true;
+    document.addEventListener("astro:before-swap", () =>
+      window.__closeLightbox?.()
+    );
+  }
+
+  document.addEventListener("astro:after-swap", () =>
+    window.scrollTo({ left: 0, top: 0, behavior: "instant" })
+  );
+</script>
